@@ -1,0 +1,16 @@
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+# Environment files
+backend/.env
+.env
+
+# Logs
+*.log
+
+# AWS credentials
+.aws/
+
+# OS files
+.DS_Store
